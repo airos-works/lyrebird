@@ -1,3 +1,6 @@
+Changes in version 0.11.0 - 2026-12-01:
+- Update dependencies with security fixes
+
 Changes in version 0.10.0 - 2026-11-04:
 - Remove hardcoded port from Lyrebird test
 - Update version of Snowflake to 2.15.3
