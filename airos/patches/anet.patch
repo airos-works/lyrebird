@@ -1,0 +1,10 @@
+--- a/github.com/wlynxg/anet/interface.go
++++ b/github.com/wlynxg/anet/interface.go
+@@ -1,5 +1,5 @@
+-//go:build !android
+-// +build !android
++//go:build !android && !haiku
++// +build !android,!haiku
+ 
+ package anet
+ 
